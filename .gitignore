@@ -1,0 +1,9 @@
+private/
+.local/
+.env
+.env.*
+*.pem
+*.key
+__pycache__/
+*.pyc
+node_modules/

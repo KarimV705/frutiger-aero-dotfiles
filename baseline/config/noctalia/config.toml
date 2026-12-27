@@ -1,0 +1,52 @@
+[shell]
+polkit_agent = true
+
+[shell.shadow]
+direction = "down"
+alpha = 0.38
+
+[shell.panel]
+transparency_mode = "glass"
+shadow = true
+
+[backdrop]
+enabled = false
+blur_intensity = 0.42
+tint_intensity = 0.12
+
+[bar.default]
+thickness = 42
+background_opacity = 0.78
+radius = 20
+margin_ends = 120
+margin_edge = 8
+padding = 16
+widget_spacing = 8
+shadow = true
+capsule = true
+capsule_fill = "surface_variant"
+capsule_radius = 16
+capsule_opacity = 0.78
+capsule_border = "outline"
+end = ["media", "tray", "notifications", "clipboard", "network", "bluetooth", "volume", "brightness", "battery", "obsidian-sync", "control-center", "session"]
+
+[[bar.default.capsule_group]]
+id = "g1"
+members = ["obsidian-sync", "wallpaper", "current"]
+accordion = true
+accordion_direction = "end"
+fill = "surface_variant"
+opacity = 0.84
+padding = 8.0
+radius = 16.0
+border = "outline"
+
+[widget.obsidian-sync]
+type = "custom_button"
+glyph = "cloud-upload"
+label = "Sync"
+tooltip = "Синхронизировать Obsidian с Google Drive"
+
+[widget.obsidian-sync.actions]
+left = "exec /home/discotemple/.local/bin/obsidian-sync-now"
+right = "exec /home/discotemple/.local/bin/obsidian-sync-now --dry-run"
