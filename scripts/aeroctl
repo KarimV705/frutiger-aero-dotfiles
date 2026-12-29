@@ -1,0 +1,9 @@
+#!/bin/sh
+set -eu
+case "${1:-toggle}" in
+  start) exec systemctl --user start aero-xmb.service ;;
+  stop) exec systemctl --user stop aero-xmb.service ;;
+  restart) exec systemctl --user restart aero-xmb.service ;;
+  status) exec systemctl --user status aero-xmb.service ;;
+  *) exec qs -c aero-xmb ipc call shell "${@:-toggle}" ;;
+esac

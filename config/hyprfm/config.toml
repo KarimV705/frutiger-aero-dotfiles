@@ -1,0 +1,68 @@
+[appearance]
+anim_curve_enter = 'OutCubic'
+anim_curve_exit = 'InCubic'
+anim_curve_transition = 'Bezier'
+anim_duration = 200
+anim_duration_fast = 100
+anim_duration_slow = 350
+animations_enabled = true
+radius_large = 21
+radius_medium = 16
+radius_small = 9
+transparency_enabled = true
+transparency_level = 1.0
+
+[bookmarks]
+
+[context_menu]
+
+[general]
+auto_refresh_icons = true
+builtin_terminal = false
+dark_theme = 'gruvbox-dark'
+default_view = 'grid'
+dependency_startup_check = true
+font_family = ''
+grid_fixed_columns = false
+hidden_last = true
+icon_theme = 'Adwaita'
+light_theme = 'catppuccin-latte'
+remember_sort_per_folder = true
+right_click_to_edit_path = true
+show_hidden = true
+single_click_opens_folders = false
+sort_ascending = true
+sort_by = 'name'
+split_orientation = 'vertical'
+theme = 'gruvbox-dark'
+
+[list_view]
+column_widths = { modified = 140, size = 110, type = 80 }
+columns = [ 'name', 'size', 'modified', 'type' ]
+
+[miller_view]
+current_fraction = 0.5
+parent_fraction = 0.20000000000000001
+
+[saved_splits]
+
+[shortcuts]
+
+[sidebar]
+auto_hide_width = 700
+hidden_quick_access = []
+position = 'left'
+visible = true
+width = 200
+
+[terminal]
+cursor_blink = true
+cursor_style = 'block'
+font_family = ''
+font_size = 0.0
+ligatures = false
+scrollback_lines = 10000
+
+[window]
+button_layout = ':close'
+show_controls = true

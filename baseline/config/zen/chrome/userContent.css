@@ -1,0 +1,19 @@
+@-moz-document url("about:blank"),
+               url("about:newtab"),
+               url("about:home") {
+
+    html, body {
+        background: url("assets/wallpaper.jpg")
+            center center / cover no-repeat fixed
+            !important;
+
+        min-height: 100vh !important;
+        margin: 0 !important;
+    }
+}
+@-moz-document url("chrome://browser/content/blanktab.html") {
+    html, body {
+        background: url("assets/wallpaper.jpg")
+            center / cover no-repeat fixed !important;
+    }
+}
